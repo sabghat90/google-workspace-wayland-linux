@@ -7,6 +7,8 @@
 ![Snap](https://img.shields.io/badge/snap-core24%20%7C%20strict-82BEA0)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
+[![Get it from the Snap Store](https://snapcraft.io/en/light/install.svg)](https://snapcraft.io/google-workspace-wayland)
+
 ## Features
 
 - **Built-in Workspace tabs** in the title bar: **Gmail · Calendar · Drive · Docs · Sheets · Meet**
