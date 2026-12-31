@@ -8,39 +8,35 @@ source-code: https://github.com/sabghat90/google-workspace-wayland-linux
 issues: https://github.com/sabghat90/google-workspace-wayland-linux/issues
 website: https://github.com/sabghat90/google-workspace-wayland-linux
 description: |
-  A lightweight, unofficial Electron 37 desktop client for Google Workspace
-  (Gmail, Calendar, Drive, Docs, Sheets, and Meet) built for native Linux
-  Wayland with PipeWire screen sharing and zero DOM injection.
+  A lightweight, unofficial **Electron 37** desktop client for **Google Workspace** (Gmail, Calendar, Drive, Docs, Sheets, and Meet) built for native Linux Wayland with **PipeWire screen sharing** and **zero DOM injection**.
 
-  Why it stands out:
-  - Native Wayland + PipeWire (WebRTCPipeWireCapturer) on core24 + gnome
-  - Crisp fractional scaling with no XWayland blur
-  - Zero DOM injection (BaseWindow + separate WebContentsViews)
-  - Hardened security: strict confinement, sandboxed renderers, contextIsolation,
-    and explicit host & permission allowlists
-  - Low background usage: backgroundThrottling enabled + 10-min idle tab
-    hibernation with Gmail pinned (measured: 1.0% CPU open & closed to tray)
-  - Lean ~102 MB trimmed build sharing host GNOME & Mesa runtimes
+  **Why it stands out:**
+  * Native Wayland + PipeWire (`WebRTCPipeWireCapturer`) on `core24` + `gnome`
+  * Crisp fractional scaling (_no XWayland blur_)
+  * Zero DOM injection (`BaseWindow` + separate `WebContentsView`s)
+  * Hardened security: `strict` confinement, sandboxed renderers, `contextIsolation`, and explicit host & permission allowlists
+  * Low background usage: `backgroundThrottling` enabled + 10-min idle tab hibernation with Gmail pinned (_measured: 1.0% CPU open & closed to tray_)
+  * Lean ~102 MB trimmed build sharing host GNOME & Mesa runtimes
 
-  Features:
-  - Quick switcher tabs for Gmail, Calendar, Drive, Docs, Sheets & Meet
-  - Unread Gmail badge, always-on-top pin, keep screen awake & persistent zoom
+  **Features:**
+  * Quick switcher tabs for Gmail, Calendar, Drive, Docs, Sheets & Meet
+  * Unread Gmail badge, always-on-top pin, keep screen awake & persistent zoom
 
-  Install:
-    sudo snap install google-workspace-wayland
+  **Install:** `sudo snap install google-workspace-wayland`
 
-  Connect media & power permissions (recommended for Google Meet):
-    sudo snap connect google-workspace-wayland:camera
-    sudo snap connect google-workspace-wayland:audio-record
-    sudo snap connect google-workspace-wayland:screen-inhibit-control
+  **Connect media & power permissions (recommended for Google Meet):**
+     sudo snap connect google-workspace-wayland:camera
+     sudo snap connect google-workspace-wayland:audio-record
+     sudo snap connect google-workspace-wayland:screen-inhibit-control
 
-  Update:
-    sudo snap refresh google-workspace-wayland
+  **Update:** `sudo snap refresh google-workspace-wayland`
 
-  Keyboard shortcuts:
-    Ctrl+= / Ctrl+- / Ctrl+0  Zoom in / out / reset
-    Ctrl+R                    Reload
-    Ctrl+Q                    Quit completely
+  **Keyboard shortcuts:**
+  * `Ctrl+=` / `Ctrl+-` / `Ctrl+0` — Zoom in / out / reset
+  * `Ctrl+R` — Reload
+  * `Ctrl+Q` — Quit completely
+
+  Source: https://github.com/sabghat90/google-workspace-wayland-linux
 
 grade: stable
 confinement: strict
