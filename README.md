@@ -9,6 +9,9 @@
 
 [![Get it from the Snap Store](https://snapcraft.io/en/light/install.svg)](https://snapcraft.io/google-workspace-wayland)
 
+[![google-workspace-wayland](https://snapcraft.io/google-workspace-wayland/badge.svg)](https://snapcraft.io/google-workspace-wayland)
+[![google-workspace-wayland](https://snapcraft.io/google-workspace-wayland/trending.svg?name=0)](https://snapcraft.io/google-workspace-wayland)
+
 ## Features
 
 - **Built-in Workspace tabs** in the title bar: **Gmail · Calendar · Drive · Docs · Sheets · Meet**
