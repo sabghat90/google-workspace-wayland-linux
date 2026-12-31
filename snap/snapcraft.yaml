@@ -8,13 +8,22 @@ source-code: https://github.com/sabghat90/google-workspace-wayland-linux
 issues: https://github.com/sabghat90/google-workspace-wayland-linux/issues
 website: https://github.com/sabghat90/google-workspace-wayland-linux
 description: |
-  A lightweight, unofficial Electron wrapper for Google Workspace (Gmail,
-  Calendar, Drive, Docs, Sheets, and Meet) built for Linux Wayland desktops
-  with native PipeWire screen sharing and zero DOM injection.
+  A lightweight, unofficial Electron 37 desktop client for Google Workspace
+  (Gmail, Calendar, Drive, Docs, Sheets, and Meet) built for native Linux
+  Wayland with PipeWire screen sharing and zero DOM injection.
+
+  Why it stands out:
+  - Native Wayland + PipeWire (WebRTCPipeWireCapturer) on core24 + gnome
+  - Crisp fractional scaling with no XWayland blur
+  - Zero DOM injection (BaseWindow + separate WebContentsViews)
+  - Hardened security: strict confinement, sandboxed renderers, contextIsolation,
+    and explicit host & permission allowlists
+  - Low background usage: backgroundThrottling enabled + 10-min idle tab
+    hibernation with Gmail pinned (measured: 1.0% CPU open & closed to tray)
+  - Lean ~102 MB trimmed build sharing host GNOME & Mesa runtimes
 
   Features:
   - Quick switcher tabs for Gmail, Calendar, Drive, Docs, Sheets & Meet
-  - Native Wayland & PipeWire screen sharing for Google Meet
   - Unread Gmail badge, always-on-top pin, keep screen awake & persistent zoom
 
   Install:
