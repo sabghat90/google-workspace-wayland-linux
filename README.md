@@ -26,7 +26,7 @@
 ### From the Snap Store
 
 ```bash
-sudo snap install google-workspace-wayland --edge
+sudo snap install google-workspace-wayland
 snap connect google-workspace-wayland:camera
 snap connect google-workspace-wayland:audio-record
 snap connect google-workspace-wayland:screen-inhibit-control
