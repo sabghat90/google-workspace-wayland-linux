@@ -12,6 +12,8 @@
 [![google-workspace-wayland](https://snapcraft.io/google-workspace-wayland/badge.svg)](https://snapcraft.io/google-workspace-wayland)
 [![google-workspace-wayland](https://snapcraft.io/google-workspace-wayland/trending.svg?name=0)](https://snapcraft.io/google-workspace-wayland)
 
+![Google Workspace Wayland screenshot](assets/screenshot.png)
+
 ## Features
 
 - **Built-in Workspace tabs** in the title bar: **Gmail · Calendar · Drive · Docs · Sheets · Meet**
