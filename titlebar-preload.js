@@ -7,6 +7,7 @@ contextBridge.exposeInMainWorld('titlebar', {
   goBack: () => ipcRenderer.send('nav:back'),
   goForward: () => ipcRenderer.send('nav:forward'),
   reload: () => ipcRenderer.send('nav:reload'),
+  openExternal: () => ipcRenderer.send('nav:open-external'),
   switchApp: (key) => ipcRenderer.send('ws:switch', key),
   onMaximizeChange: (cb) => ipcRenderer.on('window:maximized', (_e, m) => cb(m)),
   onStateChange: (cb) => ipcRenderer.on('window:state', (_e, s) => cb(s)),
