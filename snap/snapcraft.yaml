@@ -1,7 +1,12 @@
 name: google-workspace-wayland
+title: Google Workspace Wayland
 base: core24
 version: "1.0.0"
 summary: Unofficial Google Workspace client for Linux with Wayland/PipeWire support
+icon: snap/gui/icon.png
+source-code: https://github.com/sabghat90/google-workspace-wayland-linux
+issues: https://github.com/sabghat90/google-workspace-wayland-linux/issues
+website: https://github.com/sabghat90/google-workspace-wayland-linux
 description: |
   A lightweight, unofficial Electron wrapper for Google Workspace (Gmail,
   Calendar, Drive, Docs, Sheets, and Meet) built for Linux Wayland desktops
