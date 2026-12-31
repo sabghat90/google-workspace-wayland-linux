@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Google Workspace Wayland
+Comment=Unofficial Google Workspace desktop client for Linux
+Exec=google-workspace-wayland %U
+Icon=${SNAP}/usr/share/icons/hicolor/256x256/apps/google-workspace-wayland.png
+Terminal=false
+Type=Application
+Categories=Office;Network;Email;
+StartupWMClass=google-workspace-wayland

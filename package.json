@@ -1,0 +1,14 @@
+{
+  "name": "google-workspace-wayland",
+  "version": "1.0.0",
+  "description": "Unofficial Google Workspace desktop client for Linux with Wayland/PipeWire screen sharing",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron --no-sandbox .",
+    "start:wayland": "electron --no-sandbox --ozone-platform=wayland --enable-features=WebRTCPipeWireCapturer --enable-webrtc-pipewire-capturer ."
+  },
+  "devDependencies": {
+    "electron": "^37.0.0"
+  }
+}
