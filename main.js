@@ -158,7 +158,26 @@ function createTabView(key) {
   });
   view.webContents.setUserAgent(view.webContents.getUserAgent().replace(/\sElectron\/[^\s]+/i, '').replace(/\sgoogle-workspace-wayland\/[^\s]+/i, '').trim());
   view.webContents.setWindowOpenHandler(({ url }) => {
-    if (isAllowedUrl(url)) return { action: 'allow' };
+    if (isAllowedUrl(url)) {
+      if (/accounts\.google\.com\/(o\/oauth2|gsi\/|signin\/|AccountChooser)/i.test(url)) {
+        return { action: 'allow' };
+      }
+      const matchTab = /mail\.google\.com/i.test(url) ? 'gmail'
+        : /calendar\.google\.com/i.test(url) ? 'calendar'
+        : /drive\.google\.com/i.test(url) ? 'drive'
+        : /docs\.google\.com\/spreadsheets/i.test(url) ? 'sheets'
+        : /docs\.google\.com\/document/i.test(url) ? 'docs'
+        : /meet\.google\.com/i.test(url) ? 'meet'
+        : null;
+      if (matchTab) {
+        switchWorkspaceApp(matchTab);
+        const tv = tabViews.get(matchTab);
+        if (tv && !tv.webContents.isDestroyed()) tv.webContents.loadURL(url);
+      } else {
+        view.webContents.loadURL(url);
+      }
+      return { action: 'deny' };
+    }
     shell.openExternal(url).catch(() => {});
     return { action: 'deny' };
   });
